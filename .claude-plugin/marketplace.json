@@ -1,0 +1,19 @@
+{
+  "name": "caveman-compact",
+  "owner": {
+    "name": "asidko",
+    "url": "https://github.com/asidko"
+  },
+  "metadata": {
+    "description": "Token-saving prose compaction skill for Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "caveman-compact",
+      "source": "./",
+      "description": "Compact prose into terse caveman-style to save tokens — zero-dependency Claude skill. Preserves code, URLs, paths, commands, and numbers.",
+      "version": "1.0.0"
+    }
+  ]
+}

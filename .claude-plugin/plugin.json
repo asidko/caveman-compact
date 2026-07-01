@@ -1,0 +1,12 @@
+{
+  "name": "caveman-compact",
+  "description": "Compact prose into terse caveman-style to save tokens, preserving all technical substance. Zero-dependency skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "asidko",
+    "url": "https://github.com/asidko"
+  },
+  "homepage": "https://github.com/asidko/caveman-compact",
+  "license": "Unlicense",
+  "keywords": ["skill", "tokens", "compression", "prompt-engineering", "claude", "codex"]
+}
